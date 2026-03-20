@@ -1,0 +1,137 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Large geospatial files - DO NOT PUSH TO GITHUB!
+# 重要：大檔案應放在 Google Drive 或其他雲端儲存
+*.tif
+*.tiff
+*.img
+*.dem
+*.grd
+*.hdr
+
+# ESRI files
+*.aux
+*.aux.xml
+*.ovr
+*.rrd
+*.sbn
+*.sbx
+*.xml
+*.prj
+*.shp.xml
+*.cpg
+*.qpj
+
+# Raster files
+*.vrt
+*.msk
+*.tfw
+
+# Vector files (if very large)
+*.shp
+*.shx
+*.dbf
+*.gpkg
+*.geojson
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Output files (can be regenerated)
+terrain_risk_map.png
+risk_analysis_charts.png
+dem_*.tif
+merged_*.tif
+
+# Logs
+*.log
+logs/
+
+# Data directories (comment out if you want to track small data files)
+# data/
+data/**/*.tif
+data/**/*.tiff
+data/**/*.grd
+data/**/*.hdr
+
+# Specific to this project
+data/分幅_*/**/*.grd
+data/分幅_*/**/*.hdr
+data/dem_taipei_merged.tif
+data/riverpoly/*.shp
+data/riverpoly/*.shx
+data/riverpoly/*.dbf
+data/riverpoly/*.prj
+data/riverpoly/*.qpj
+data/riverpoly/*.cpg
+data/鄉(鎮、市、區)界線*/*.shp
+data/鄉(鎮、市、區)界線*/*.shx
+data/鄉(鎮、市、區)界線*/*.dbf
+data/鄉(鎮、市、區)界線*/*.prj
+
+# Generated outputs
+terrain_risk_audit.json
+*.png
+*.jpg
+*.jpeg
+
+# Colab specific
+drive/
+MyDrive/
+
+# Windows specific
+desktop.ini
+$RECYCLE.BIN/
