@@ -90,9 +90,9 @@ Thumbs.db
 temp/
 tmp/
 
-# Output files (can be regenerated)
-terrain_risk_map.png
-risk_analysis_charts.png
+# Output files (can be regenerated - but we want to keep these)
+# terrain_risk_map.png
+# risk_analysis_charts.png
 dem_*.tif
 merged_*.tif
 
@@ -122,11 +122,11 @@ data/鄉(鎮、市、區)界線*/*.shx
 data/鄉(鎮、市、區)界線*/*.dbf
 data/鄉(鎮、市、區)界線*/*.prj
 
-# Generated outputs
-terrain_risk_audit.json
-*.png
-*.jpg
-*.jpeg
+# Generated outputs (but we want to keep the risk audit and charts)
+# terrain_risk_audit.json
+# *.png
+# *.jpg
+# *.jpeg
 
 # Colab specific
 drive/
